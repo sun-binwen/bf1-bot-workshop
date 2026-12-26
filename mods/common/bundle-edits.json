@@ -1,0 +1,311 @@
+[
+  {
+    "file": "Properties/AssemblyInfo.cs",
+    "start": 28,
+    "remove": 1,
+    "insert": [
+      ""
+    ],
+    "prefix": 0,
+    "suffix": 67
+  },
+  {
+    "file": "Classes.cs",
+    "start": 537,
+    "remove": 0,
+    "insert": [
+      "                if (ProfilesLibrary.IsLoaded(ProfileVersion.Battlefield1))",
+      "                    continue;",
+      ""
+    ]
+  },
+  {
+    "file": "Classes.cs",
+    "start": 505,
+    "remove": 0,
+    "insert": [
+      "                if (ProfilesLibrary.IsLoaded(ProfileVersion.Battlefield1))",
+      "                    continue;",
+      ""
+    ]
+  },
+  {
+    "file": "Classes.cs",
+    "start": 423,
+    "remove": 0,
+    "insert": [
+      "            if (ProfilesLibrary.IsLoaded(ProfileVersion.Battlefield1))",
+      "                return mvdbMaterial;",
+      ""
+    ]
+  },
+  {
+    "file": "Classes.cs",
+    "start": 381,
+    "remove": 0,
+    "insert": [
+      "            if (ProfilesLibrary.IsLoaded(ProfileVersion.Battlefield1))",
+      "                return;",
+      ""
+    ]
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 993,
+    "remove": 2,
+    "insert": [
+      "stockData);",
+      "                        if (TypeLibrary.IsSubClassOf(parEntry.Type, \"MeshAsset\") && BmCache.MeshVariationEntries.TryGetValue(parEntry, out var variants) && variants.ContainsKey(0"
+    ],
+    "prefix": 49,
+    "suffix": 2
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 990,
+    "remove": 1,
+    "insert": [
+      "TryGetAssetData(parEntry, out AssetData stockData"
+    ],
+    "prefix": 32,
+    "suffix": 2
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 774,
+    "remove": 0,
+    "insert": [
+      "                                if (pair.Value == null)",
+      "                                    continue;",
+      ""
+    ]
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 769,
+    "remove": 1,
+    "insert": [
+      "if (pair.Value != null)",
+      "                                    "
+    ],
+    "prefix": 32,
+    "suffix": 32
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 756,
+    "remove": 1,
+    "insert": [
+      "if (variationBlocks != null || !ProfilesLibrary.IsLoaded(ProfileVersion.Battlefield1))",
+      "                                    "
+    ],
+    "prefix": 32,
+    "suffix": 37
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 704,
+    "remove": 1,
+    "insert": [
+      ".Where(id => !targetBundle.HasValue || id == targetBundle.Value)"
+    ],
+    "prefix": 45,
+    "suffix": 31
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 697,
+    "remove": 1,
+    "insert": [
+      ", int? targetBundle"
+    ],
+    "prefix": 63,
+    "suffix": 1
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 92,
+    "remove": 1,
+    "insert": [
+      ", targetBundle"
+    ],
+    "prefix": 48,
+    "suffix": 2
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 90,
+    "remove": 1,
+    "insert": [
+      "targetBundle.HasValue ? new List<int> { targetBundle.Value } : "
+    ],
+    "prefix": 43,
+    "suffix": 32
+  },
+  {
+    "file": "BundleManager.cs",
+    "start": 84,
+    "remove": 1,
+    "insert": [
+      ", int? targetBundle = null"
+    ],
+    "prefix": 70,
+    "suffix": 1
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 1167,
+    "remove": 1,
+    "insert": [
+      "ulong resourceId = reader.ReadULong();",
+      "                        ResAssetEntry resAssetEntry = resourceId == 0 ? null : AM.GetResEntry(resourceId"
+    ],
+    "prefix": 24,
+    "suffix": 2
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 1001,
+    "remove": 1,
+    "insert": [
+      "?.ResRid ?? 0ul"
+    ],
+    "prefix": 48,
+    "suffix": 2
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 851,
+    "remove": 1,
+    "insert": [
+      "?.Name ?? \"(no shader block)\""
+    ],
+    "prefix": 262,
+    "suffix": 5
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 544,
+    "remove": 1,
+    "insert": [
+      "{",
+      "                                MeshVariOriginalData entry = MeshVariationEntries[refEntry][mvdbEntry.VariationAssetNameHash];",
+      "                                if (!entry.dbLocations.ContainsKey(parEntry))",
+      "                                    entry.dbLocations.Add(parEntry, j);",
+      "                            }"
+    ],
+    "prefix": 28,
+    "suffix": 0
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 533,
+    "remove": 1,
+    "insert": [
+      " && !ProfilesLibrary.IsLoaded(ProfileVersion.Battlefield1)"
+    ],
+    "prefix": 60,
+    "suffix": 1
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 419,
+    "remove": 1,
+    "insert": [
+      "Invariant"
+    ],
+    "prefix": 35,
+    "suffix": 3
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 306,
+    "remove": 1,
+    "insert": [
+      "levelBundleId == -1 ? new List<int>() : new List<int> { levelBundleId"
+    ],
+    "prefix": 35,
+    "suffix": 3
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 304,
+    "remove": 1,
+    "insert": [
+      "lock (forLock)",
+      "                {",
+      "                    if (BundleParents.TryGetValue(levelBundleId, out List<int> existingParents))",
+      "                        BundleParents[levelBundleId] = existingParents.Union(Parents).ToList();",
+      "                    else",
+      "                        BundleParents.Add(levelBundleId, new List<int>(Parents));",
+      "                }"
+    ],
+    "prefix": 16,
+    "suffix": 0
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 302,
+    "remove": 1,
+    "insert": [
+      "int levelBundleId = AM.GetBundleId(\"win32/\" + LevelName);",
+      "            if (levelBundleId != -1"
+    ],
+    "prefix": 12,
+    "suffix": 1
+  },
+  {
+    "file": "BmCache.cs",
+    "start": 81,
+    "remove": 0,
+    "insert": [
+      "        private static Dictionary<string, AssetLogger> scopedLoggers;",
+      "",
+      "        public static void PrepareScopedAssetLookup(FrostyTaskWindow task)",
+      "        {",
+      "            CreateCacheEnumerateSharedBundles(task);",
+      "            CreateCacheEnumerateSublevelBundles(task);",
+      "            FindAllNetRegObjectReferences(task);",
+      "            CreateCacheMeshVariationDatabase(task);",
+      "            CreateCacheEnumerateTextureResId(task);",
+      "            scopedLoggers = new Dictionary<string, AssetLogger> { { \"null\", new AssetLogger() } };",
+      "            foreach (Type type in Assembly.GetExecutingAssembly().GetTypes().Where(t => t.IsSubclassOf(typeof(AssetLogger))))",
+      "            {",
+      "                var logger = (AssetLogger)Activator.CreateInstance(type);",
+      "                scopedLoggers.Add(logger.AssetType, logger);",
+      "            }",
+      "            IsLoaded = true;",
+      "            App.Logger.Log(\"Bundle dependency indexes are ready. EBX data will be read on demand.\");",
+      "        }",
+      "",
+      "        internal static bool TryGetAssetData(EbxAssetEntry entry, out AssetData data)",
+      "        {",
+      "            if (UnmodifiedAssetData.TryGetValue(entry, out data))",
+      "                return true;",
+      "            if (scopedLoggers == null || entry.IsAdded ||",
+      "                entry.Type == \"NetworkRegistryAsset\" || entry.Type == \"MeshVariationDatabase\")",
+      "                return false;",
+      "",
+      "            var asset = AM.GetEbx(entry, true);",
+      "            var logger = scopedLoggers.FirstOrDefault(pair => TypeLibrary.IsSubClassOf(entry.Type, pair.Key)).Value;",
+      "            data = (logger ?? scopedLoggers[\"null\"]).GetAssetData(entry, asset);",
+      "            if (NetRegReferences.TryGetValue(entry, out List<Guid> registeredObjects))",
+      "            {",
+      "                data.Objects = new List<EbxImportReference>();",
+      "                foreach (Guid guid in registeredObjects)",
+      "                {",
+      "                    var obj = asset.GetObject(guid);",
+      "                    if (obj == null)",
+      "                        continue;",
+      "                    data.Objects.Add(new EbxImportReference { FileGuid = entry.Guid, ClassGuid = guid });",
+      "                    if (!NetRegReferenceTypes.Contains(obj.GetType().Name))",
+      "                        NetRegReferenceTypes.Add(obj.GetType().Name);",
+      "                }",
+      "            }",
+      "            UnmodifiedAssetData.Add(entry, data);",
+      "            return true;",
+      "        }",
+      ""
+    ]
+  }
+]

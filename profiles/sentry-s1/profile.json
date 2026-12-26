@@ -1,0 +1,33 @@
+{
+  "id": "sentry-s1",
+  "title": "全能哨兵 S1 3.3",
+  "inputs": [
+    "BF1BOT_3779779_Pre-Alpha_v0.3.zip",
+    "BF1BOT-AI-Patch-v0.5.21-win-x64.zip",
+    "FrostyEditor.zip",
+    "FrostyModManager.zip",
+    "BF1-Player-Elite-Menu.fbmod",
+    "Roslyn.zip",
+    "Net48.zip",
+    "BundleManager.zip",
+    "MG1417.zip"
+  ],
+  "mods": [
+    {
+      "file_name": "BF1-Sentry-S1.fbmod",
+      "version": "3.3"
+    },
+    {
+      "file_name": "MG1417-Sound.fbmod",
+      "version": "1.0"
+    },
+    {
+      "file_name": "BF1-Vickers-and-BL9.fbmod",
+      "version": "1.0"
+    },
+    {
+      "file_name": "BF1-Verdun-Frontline.fbmod",
+      "version": "1.0"
+    }
+  ]
+}

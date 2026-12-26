@@ -1,0 +1,21 @@
+name: Workshop checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Windows PowerShell
+        shell: powershell
+        run: |
+          .\tests\Smoke.ps1
+          .\tests\Paths.ps1
+      - name: PowerShell 7
+        shell: pwsh
+        run: |
+          .\tests\Smoke.ps1
+          .\tests\Paths.ps1

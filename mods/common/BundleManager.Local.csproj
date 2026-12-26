@@ -1,0 +1,44 @@
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>BundleManager</AssemblyName>
+    <RootNamespace>BundleManager</RootNamespace>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkRootPath>$(MSBuildProjectDirectory)\net48-refs\build\</TargetFrameworkRootPath>
+    <CscToolPath>$(MSBuildProjectDirectory)\roslyn-4.12.0\tasks\net472</CscToolPath>
+    <CscToolExe>csc.exe</CscToolExe>
+    <LangVersion>latest</LangVersion>
+    <OutputPath>bin\</OutputPath>
+    <SourcePath>..\Swbf2BundleManager</SourcePath>
+    <FrostyPath>..\editor</FrostyPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="FrostyControls"><HintPath>$(FrostyPath)\FrostyControls.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FrostyCore"><HintPath>$(FrostyPath)\FrostyCore.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FrostyHash"><HintPath>$(FrostyPath)\FrostyHash.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FrostyModSupport"><HintPath>$(FrostyPath)\FrostyModSupport.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FrostySdk"><HintPath>$(FrostyPath)\FrostySdk.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="AtlasTexturePlugin"><HintPath>$(FrostyPath)\Plugins\AtlasTexturePlugin.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DuplicationPlugin"><HintPath>$(FrostyPath)\Plugins\DuplicationPlugin.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FsLocalizationPlugin"><HintPath>$(FrostyPath)\Plugins\FsLocalizationPlugin.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="MeshSetPlugin"><HintPath>$(FrostyPath)\Plugins\MeshSetPlugin.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="RootInstanceEntriesPlugin"><HintPath>$(FrostyPath)\Plugins\RootInstanceEntriesPlugin.dll</HintPath><Private>false</Private></Reference>
+    <Compile Include="$(SourcePath)\*.cs" />
+    <Compile Include="$(SourcePath)\Properties\AssemblyInfo.cs" />
+    <Compile Include="$(SourcePath)\Windows\LevelBundlesWindow.xaml.cs"><Link>Windows\LevelBundlesWindow.xaml.cs</Link></Compile>
+    <Page Include="$(SourcePath)\Windows\LevelBundlesWindow.xaml"><Link>Windows\LevelBundlesWindow.xaml</Link></Page>
+    <Page Include="$(SourcePath)\Themes\Generic.xaml"><Link>Themes\Generic.xaml</Link></Page>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

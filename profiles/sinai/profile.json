@@ -1,0 +1,32 @@
+{
+  "id": "sinai",
+  "title": "西奈沙漠坦克大战",
+  "inputs": [
+    "BF1BOT_3779779_Pre-Alpha_v0.3.zip",
+    "BF1BOT-AI-Patch-v0.5.21-win-x64.zip",
+    "FrostyEditor.zip",
+    "FrostyModManager.zip",
+    "BF1-Player-Elite-Menu.fbmod",
+    "Roslyn.zip",
+    "Net48.zip",
+    "BundleManager.zip"
+  ],
+  "mods": [
+    {
+      "file_name": "BF1-Player-Elite-Menu.fbmod",
+      "version": "0.5.21"
+    },
+    {
+      "file_name": "BF1-Vickers-and-FK96.fbmod",
+      "version": "1.0"
+    },
+    {
+      "file_name": "BF1-Sinai-Conquest-Extra-Tanks.fbmod",
+      "version": "1.5"
+    },
+    {
+      "file_name": "BF1-Tanks-MaxHealth-x10.fbmod",
+      "version": "1.0"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "file": "BF1-Player-Elite-Menu.fbmod",
+    "sha256": "276C3DFB078D70C8EB32AC2B6EC49E7419EDECE423AAE661F61C63A7DABEC80B",
+    "url": null
+  },
+  {
+    "file": "BF1BOT-AI-Patch-v0.5.21-win-x64.zip",
+    "sha256": "47C146FDC1C5F81FD2597205071618329A46F2B6EB5CB1B17DB69326465A4BC0",
+    "url": "https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases/download/v0.5.21/BF1BOT-AI-Patch-v0.5.21-win-x64.zip",
+    "bytes": 12724865
+  },
+  {
+    "file": "BundleManager.zip",
+    "localNames": ["Swbf2BundleManager-7ac7814af40e24bafe80c501bcf057610725c451.zip"],
+    "sha256": "3ED4E24F0230395760926D1A3339DEA120BD9EB8AA6712AD1DCC631CD17A6CBA",
+    "url": "https://codeload.github.com/FrostyForge/Swbf2BundleManager/zip/7ac7814af40e24bafe80c501bcf057610725c451",
+    "bytes": 46156
+  },
+  {
+    "file": "FrostyEditor.zip",
+    "sha256": "6ECA779AAC4A150F1C46934C0455522269A1820B6D3E0B8727C13A81CA9106F8",
+    "url": "https://github.com/CadeEvs/FrostyToolsuite/releases/download/v1.0.6.3/FrostyEditor.zip",
+    "bytes": 95709035
+  },
+  {
+    "file": "FrostyModManager.zip",
+    "localNames": ["战地1MOD\\战地1MOD加载工具.zip","战地1MOD加载工具.zip"],
+    "sha256": "C7CF94239BCFEB9203330DEBE7C68C8A02C07BB24DF44DDE8D69ACE934C69B19",
+    "url": "https://github.com/CadeEvs/FrostyToolsuite/releases/download/v1.0.6.3/FrostyModManager.zip",
+    "bytes": 83316582
+  },
+  {
+    "file": "MG1417.zip",
+    "sha256": "83F26960E8CBF5ED8DEB26A449C008BEB509657C92EEEEAA7A14CF75F3C6C21B",
+    "page": "https://mc1530.lanzouv.com/i1mbj4jdj01c",
+    "bytes": 86877,
+    "localNames": ["未改射速的撕布机MG1417.zip"],
+    "url": null
+  },
+  {
+    "file": "Net48.zip",
+    "localNames": ["microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg"],
+    "sha256": "8A7E348538E7EB91351696911689F49E3D4F63F8BAB517432BBE159B8B1104A2",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netframework.referenceassemblies.net48/1.0.3/microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg",
+    "bytes": 20997929
+  },
+  {
+    "file": "Roslyn.zip",
+    "localNames": ["microsoft.net.compilers.toolset.4.12.0.nupkg"],
+    "sha256": "FE24EF31A6FFCB7C49383D2FD362763DEE291AD9B9D98CC0C19EF80203B99EBC",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.net.compilers.toolset/4.12.0/microsoft.net.compilers.toolset.4.12.0.nupkg",
+    "bytes": 21775071
+  },
+  {
+    "file": "Salvo40.fbmod",
+    "localNames": ["BF1-Airburst-Salvo-40.fbmod"],
+    "sha256": "17CB0DBA24C5F0DC784E8347701845757A0022C6662F7B26C5E4369C9A1161D8",
+    "url": "https://raw.githubusercontent.com/maniac1um/BF1-MODS/4ddeaac74648eb2f745b78ac290a52b6abcb38f4/Airbust%20Motar/V0.4/Mod/BF1-Airburst-Salvo-40.fbmod",
+    "bytes": 61183
+  },
+  {
+    "file": "BF1BOT_3779779_Pre-Alpha_v0.3.zip",
+    "sha256": "6F1F26DAD4C24794936B5F2EC8905B77D57ACBF270BC50D3F473FD4F4E53205A",
+    "bytes": 832150543,
+    "localNames": ["bf1_retail_3779779_bot\\BF1BOT_3779779_Pre-Alpha_v0.3.zip","bf1_retail_bot\\旧版本\\BF1BOT_3779779_Pre-Alpha_v0.3.zip"],
+    "url": null
+  }
+]
