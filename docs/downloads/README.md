@@ -1,10 +1,12 @@
 # 资源下载和文件核对
 
-**[工坊 v1.0.0 ZIP](https://github.com/sun-binwen/bf1-bot-workshop/archive/refs/tags/v1.0.0.zip) · [首版附件与 SHA256SUMS.txt](https://github.com/sun-binwen/bf1-bot-workshop/releases/tag/v1.0.0) · [完整安装步骤](../getting-started/README.md)**
+**[工坊 v1.0.0 ZIP](https://github.com/sun-binwen/bf1-bot-workshop/releases/download/v1.0.0/bf1-bot-workshop-v1.0.0.zip) · [首版附件与 SHA256SUMS.txt](https://github.com/sun-binwen/bf1-bot-workshop/releases/tag/v1.0.0) · [完整安装步骤](../getting-started/README.md)**
 
 先确认游戏构建为 3779779，并且能使用 MSK v0.3。只有原版 Steam 或 EA app 的玩家请先做[版本检查](../getting-started/README.md#1-准备独立游戏副本)。缺少兼容的游戏或 MSK 时，下载其他包也无法开局。
 
 ## 按玩法取包
+
+**想先读教程**可下载 [AI v0.5.21 离线文档 ZIP](https://github.com/sun-binwen/bf1-bot-workshop/releases/download/v1.0.0/BF1BOT-AI-v0.5.21-guides.zip)，内含作者的新手指南、安装回退、控制台和实验功能说明。其 SHA-256 为 `2D1610D92EB6CD282EBE5005B56557620CF81DF152041123195A7CBABDD44FE4`。首版 `SHA256SUMS.txt` 对应工坊 ZIP 和三份武器教程 ZIP。用 `Get-FileHash -Algorithm SHA256 -LiteralPath '文件的完整路径'` 对照。
 
 | 想玩什么 | 需要准备什么 |
 |---|---|
@@ -18,8 +20,8 @@
 
 | 文件 | 字节数 | 怎么辨认 |
 |---|---:|---|
-| `BF1BOT_3779779_Pre-Alpha_v0.3.zip` | 832,150,543 | Misaka_Mikoto_01 的原包，常见于 `bf1_retail_3779779_bot` 或 `bf1_retail_bot\旧版本`。见[发布视频简介的网盘入口](https://www.bilibili.com/video/BV1GQ1yzLEXg/)。未确认原包转载许可，下载后请[核对原说明和风险](../upstream/README.md#msk-v03)。不要用 5161504 v0.4 替代。 |
-| `未改射速的撕布机MG1417.zip` | 86,877 | Misaka_1530 的改枪声版。名字中有「未改射速」，内部数据为 1200 RPM、250 发。普通版、M1917 包均不匹配。导入后缓存名为 `MG1417.zip`。 |
+| `BF1BOT_3779779_Pre-Alpha_v0.3.zip` | 832,150,543 | Misaka_Mikoto_01 的原包，常见于 `bf1_retail_3779779_bot` 或 `bf1_retail_bot\旧版本`。见[发布视频简介的网盘入口](https://www.bilibili.com/video/BV1GQ1yzLEXg/)。[转载申请](https://github.com/sun-binwen/bf1-bot-workshop/issues/1)尚待确认，下载后请[核对原说明和风险](../upstream/README.md#msk-v03)。不要用 5161504 v0.4 替代。 |
+| `未改射速的撕布机MG1417.zip` | 86,877 | [御坂1530号的原视频](https://www.bilibili.com/video/BV1SnCozTEUH/)简介给出两版，选改枪声版。名字中有「未改射速」，内部数据为 1200 RPM、250 发。普通版、M1917 包均不匹配。导入后缓存名为 `MG1417.zip`。 |
 | `战地1MOD加载工具.zip` | 83,316,582 | 已核对的同名原件与 [Frosty Mod Manager 1.0.6.3](https://github.com/CadeEvs/FrostyToolsuite/releases/download/v1.0.6.3/FrostyModManager.zip) 哈希一致。也可以直接让脚本下载。 |
 
 在工坊根目录打开 PowerShell。把路径换成实际下载目录，只传入存在的目录。下面只检查已知文件名，不递归扫描，不启动网盘客户端，不会自动复制或运行任何文件。

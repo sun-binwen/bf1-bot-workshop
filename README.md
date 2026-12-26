@@ -1,6 +1,6 @@
 # BF1 Bot Workshop · 战地 1 人机模组工坊
 
-**[下载工坊 v1.0.0 ZIP](https://github.com/sun-binwen/bf1-bot-workshop/archive/refs/tags/v1.0.0.zip) · [资源与原教程附件](https://github.com/sun-binwen/bf1-bot-workshop/releases/tag/v1.0.0) · [下载清单](docs/downloads/README.md) · [Windows 安装步骤](docs/getting-started/README.md)**
+**[下载工坊 v1.0.0 ZIP](https://github.com/sun-binwen/bf1-bot-workshop/releases/download/v1.0.0/bf1-bot-workshop-v1.0.0.zip) · [资源与原教程附件](https://github.com/sun-binwen/bf1-bot-workshop/releases/tag/v1.0.0) · [下载清单](docs/downloads/README.md) · [Windows 安装步骤](docs/getting-started/README.md)**
 
 在《战地 1》的离线人机对局里玩全能哨兵、架设维克斯机枪、打凡尔登行动，或者自己做一套新玩法。这里提供 **11 套 Frosty 组合、原版和 AI 两条基础路线、C# 生成器与 Windows PowerShell 脚本**。
 
@@ -9,7 +9,7 @@
 > [!IMPORTANT]
 > **先核对版本和材料，再下载大文件。** 本项目复现 Windows x64 上的 BF1 3779779（资源 head 1386013）+ Misaka_Mikoto_01 的 MSK Pre-Alpha v0.3 + [AI 补丁 v0.5.21](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases/tag/v0.5.21)。新版游戏或 MSK 5161504 不能直接套用。游戏、MSK 原件和第三方 Mod 均不随仓库分发。
 >
-> **开局前先确认 MSK v0.3。** 需要已有能进图的同版离线环境，或由原作者、获授权的渠道取得 `BF1BOT_3779779_Pre-Alpha_v0.3.zip`。[原发布视频](https://www.bilibili.com/video/BV1GQ1yzLEXg/)简介有百度网盘入口，找 `bf1_retail_3779779_bot` 内的同名原件，下载后先核对哈希。[原版核对方法](docs/upstream/README.md#msk-v03)
+> **开局前先确认 MSK v0.3。** 需要已有能进图的同版离线环境，或由原作者、获授权的渠道取得 `BF1BOT_3779779_Pre-Alpha_v0.3.zip`。[原发布视频](https://www.bilibili.com/video/BV1GQ1yzLEXg/)简介有百度网盘入口，找 `bf1_retail_3779779_bot` 内的同名原件，下载后先核对哈希。[原版核对方法](docs/upstream/README.md#msk-v03) · [转载许可申请进度](https://github.com/sun-binwen/bf1-bot-workshop/issues/1)
 >
 > **维克斯和 MG14/17 是两种武器。** 维克斯由[本地生成器](mods/common/ExportVickers.cs)制作，单玩 `vickers` 无需另找机枪包。两套哨兵另需 [MG14/17 改枪声版 ZIP 下载页](https://mc1530.lanzouv.com/i1mbj4jdj01c)，文件名为 `未改射速的撕布机MG1417.zip`。没有它也可以玩 `verdun-bl9`。
 
@@ -46,7 +46,7 @@
 
 依赖校验通过、原版能出生、AI 能进图后，再开始构建。**只加载 `output` 里的对应文件**，别把原始精英菜单、单独的迫击炮包和合并版一起加载。
 
-手里已有网盘下载文件时，运行 `.\scripts\Find-Inputs.ps1 -Directory 'D:\BaiduNetdiskDownload'`，把目录换成自己的。它只按已知名称校验，不会打开网盘客户端。按[下载清单](docs/downloads/README.md)导入后，运行 `.\scripts\Guides.ps1`，可在 `.local\guides` 阅读原作者的三份说明。
+手里已有网盘下载文件时，运行 `.\scripts\Find-Inputs.ps1 -Directory 'D:\BaiduNetdiskDownload'`，把目录换成自己的。它只按已知名称校验，不会打开网盘客户端。按[下载清单](docs/downloads/README.md)导入后，运行 `.\scripts\Guides.ps1`，可在 `.local\guides` 阅读原作者的三份说明。也可单独下载 [AI 原作者的四份中文教程](https://github.com/sun-binwen/bf1-bot-workshop/releases/download/v1.0.0/BF1BOT-AI-v0.5.21-guides.zip)，不需要安装工具。
 
 ## 项目导航
 
@@ -56,6 +56,6 @@
 
 ## 致谢与授权
 
-感谢 **Misaka_Mikoto_01** 提供原版离线人机基础，[moom1zzziii-glitch](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/tree/v0.5.21) 提供 AI 补丁与控制台，**Misaka_1530** 制作 MG 包，[maniac1um](https://github.com/maniac1um/BF1-MODS) 提供空爆方案，[luochenggongcn](https://github.com/luochenggongcn/BF1-Deployable-MG) 分享可部署机枪方法，以及 [Frosty 工具团队](https://github.com/CadeEvs/FrostyToolsuite) 和 [Bundle Manager 社区](https://github.com/FrostyForge/Swbf2BundleManager)。
+感谢 **Misaka_Mikoto_01** 提供原版离线人机基础，[moom1zzziii-glitch](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/tree/v0.5.21) 提供 AI 补丁与控制台，[御坂1530号 / Misaka_1530](https://www.bilibili.com/video/BV1SnCozTEUH/) 制作 MG 包，[maniac1um](https://github.com/maniac1um/BF1-MODS) 提供空爆方案，[luochenggongcn](https://github.com/luochenggongcn/BF1-Deployable-MG) 分享可部署机枪方法，以及 [Frosty 工具团队](https://github.com/CadeEvs/FrostyToolsuite) 和 [Bundle Manager 社区](https://github.com/FrostyForge/Swbf2BundleManager)。
 
 详见 [逐项引用和贡献](CREDITS.md) 与 [第三方权利说明](THIRD_PARTY_NOTICES.md)。非 EA、DICE 官方项目。仓库授权仅涉及有权许可的原创部分。

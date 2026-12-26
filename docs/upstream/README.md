@@ -25,6 +25,8 @@
 
 作者 [moom1zzziii-glitch](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize)。打开 [v0.5.21 发布页](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases/tag/v0.5.21)，选择 `BF1BOT-AI-Patch-v0.5.21-win-x64.zip`，可对照同页 `SHA256SUMS.txt`。GitHub 自动生成的 Source code 压缩包不包含完整可运行发行环境。
 
+[下载四份中文原文 ZIP](https://github.com/sun-binwen/bf1-bot-workshop/releases/download/v1.0.0/BF1BOT-AI-v0.5.21-guides.zip)。附件保留[上游源码快照](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/tree/51cd366d36f840e44729dacdb5e068efc3f041a1)的目录结构与许可证。`release` 目录内的两份说明也已和 Windows 发行包逐字节核对。
+
 | 原作者文档 | 什么时候看 |
 |---|---|
 | [新手请先看](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/blob/v0.5.21/release/新手请先看.txt) | 第一次安装、添加人机、最小验证 |
@@ -36,7 +38,7 @@
 
 ## 两个第三方 Mod
 
-- **MG14/17**。寻找 `未改射速的撕布机MG1417.zip`，整包 SHA-256 为 `83F26960E8CBF5ED8DEB26A449C008BEB509657C92EEEEAA7A14CF75F3C6C21B`。内部资源标题 `MG1414yazhiJiaqiang`，作者字段 `Misaka_1530`。实际原包参数为 1200 RPM、250 发，不能只看下载名。已核对[蓝奏云改枪声版页面](https://mc1530.lanzouv.com/i1mbj4jdj01c)的文件名，下载后用 `Import.ps1` 核对实际内容。不接受另一份「1200射速250发无后座」ZIP。工坊只将两处弹匣容量改成 1000，保留原始声音相关资源。
+- **MG14/17**。寻找 `未改射速的撕布机MG1417.zip`，整包 SHA-256 为 `83F26960E8CBF5ED8DEB26A449C008BEB509657C92EEEEAA7A14CF75F3C6C21B`。内部资源标题 `MG1414yazhiJiaqiang`，作者字段 `Misaka_1530`。实际原包参数为 1200 RPM、250 发，不能只看下载名。已对照[御坂1530号的原发布视频](https://www.bilibili.com/video/BV1SnCozTEUH/)和[蓝奏云改枪声版页面](https://mc1530.lanzouv.com/i1mbj4jdj01c)的文件名，下载后用 `Import.ps1` 核对实际内容。不接受另一份「1200射速250发无后座」ZIP。工坊只将两处弹匣容量改成 1000，保留原始声音相关资源。
 - **空爆齐射**。取自 [maniac1um 的 Airbust Motar V0.4](https://github.com/maniac1um/BF1-MODS/tree/4ddeaac74648eb2f745b78ac290a52b6abcb38f4/Airbust%20Motar/V0.4)，参见该目录的 README 与 AGENT.md。脚本下载 `Mod/BF1-Airburst-Salvo-40.fbmod`，本地命名 `Salvo40.fbmod`。AB.5 在本机合并，不要额外加载 V0.4 或同名 V0.5。
 
 ## Frosty 和编译工具
