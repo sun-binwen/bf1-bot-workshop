@@ -1,5 +1,7 @@
 # BF1 Bot Workshop · 战地 1 人机模组工坊
 
+<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=64&amp;v=4" alt="" width="24" height="24" align="absmiddle"> <strong>Built with OpenAI Codex</strong></a>
+
 **[下载工坊 v1.0.0 ZIP](https://github.com/sun-binwen/bf1-bot-workshop/releases/download/v1.0.0/bf1-bot-workshop-v1.0.0.zip) · [资源与原教程附件](https://github.com/sun-binwen/bf1-bot-workshop/releases/tag/v1.0.0) · [下载清单](docs/downloads/README.md) · [Windows 安装步骤](docs/getting-started/README.md)**
 
 在《战地 1》的离线人机对局里玩全能哨兵、架设维克斯机枪、打凡尔登行动，或者自己做一套新玩法。这里提供 **11 套 Frosty 组合、原版和 AI 两条基础路线、C# 生成器与 Windows PowerShell 脚本**。
