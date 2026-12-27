@@ -26,14 +26,32 @@ foreach($name in $recipe.inputs){
     $resources+=[pscustomobject]@{file=$name;state=$state}
 }
 if($Game){
-    $Game=(Resolve-Path -LiteralPath $Game).Path
+    try{
+        $directory=Get-Item -LiteralPath $Game -Force -ErrorAction Stop
+        if($directory.PSProvider.Name -ne 'FileSystem' -or !$directory.PSIsContainer){
+            $issues.Add("Game path is not a directory: $Game")
+            $Game=$null
+        }else{$Game=$directory.FullName}
+    }catch{
+        $issues.Add("Game path not found or inaccessible: $Game")
+        $Game=$null
+    }
+}
+if($Game){
     Assert-PlainPath $Game
 
     foreach($item in $runtime.PSObject.Properties){
         $file=$item.Name
         if($file -eq 'bf1bot.dll' -and $Profile -eq 'vanilla'){$file='dinput8.dll'}
         elseif($file -eq 'dinput8.dll' -and $Profile -eq 'vanilla'){continue}
-        try{Assert-Hash "$Game\$file" $item.Value}catch{$issues.Add("Missing or different: $file")}
+        $target=Join-Path $Game $file
+        try{
+            if(!(Test-Path -LiteralPath $target -PathType Leaf -ErrorAction Stop)){
+                $issues.Add("Missing file: $file")
+            }elseif((Get-FileHash -LiteralPath $target -Algorithm SHA256 -ErrorAction Stop).Hash -ne $item.Value){
+                $issues.Add("SHA256 mismatch: $file")
+            }
+        }catch{$issues.Add("Unreadable file: $file")}
     }
     if($Profile -ne 'vanilla'){
         foreach($name in 'bf1bot_patches.txt','bf1bot_spot.ini','bf1bot_tweaks.ini'){

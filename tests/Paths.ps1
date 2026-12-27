@@ -16,6 +16,24 @@ try{
     }
     [IO.File]::WriteAllBytes("$patch\layout.toc",[byte[]](8,104,101,97,100,0,1))
     [IO.File]::WriteAllText("$patch\mods.json",'[{"name":')
+    foreach($invalid in @("$friend\Missing","$patch\mods.json")){
+        $report=& "$friend\scripts\Doctor.ps1" -Game $invalid -Profile vanilla -Json | ConvertFrom-Json
+        if($report.runtimeFilesMatch -or $report.issues.Count -ne 1 -or $report.issues[0] -notlike 'Game path*'){
+            throw 'Invalid game path should produce one structured path error'
+        }
+    }
+    $rejected=$false
+    try{& "$friend\scripts\Doctor.ps1" -Game "$friend\Missing" -Json -RequireReady | Out-Null}
+    catch{$rejected=$_.Exception.Message -like 'Runtime checks failed:*'}
+    if(!$rejected){throw 'RequireReady must reject invalid paths after reporting'}
+    [IO.File]::WriteAllText("$friend\Game\bf1.exe",'test')
+    $locked=[IO.File]::Open("$friend\Game\dbdata.dll",'CreateNew','Write','None')
+    try{
+        $report=& "$friend\scripts\Doctor.ps1" -Game "$friend\Game" -Profile vanilla -Json | ConvertFrom-Json
+        foreach($expected in 'Missing file: Data/layout.toc','SHA256 mismatch: bf1.exe','Unreadable file: dbdata.dll'){
+            if($expected -notin $report.issues){throw "Missing diagnostic: $expected"}
+        }
+    }finally{$locked.Dispose()}
     $status=& "$friend\scripts\Doctor.ps1" -Game "$friend\Game" -Json|ConvertFrom-Json
     if($status.runtimeFilesMatch -or 'Unexpected deployed head' -notin $status.issues -or 'Invalid mods.json, load order or versions' -notin $status.issues){
         throw 'Expected structured failures for damaged deployment'
@@ -36,9 +54,12 @@ try{
     $empty=& "$friend\scripts\Find-Inputs.ps1" -Directory $friend -Json
     if($empty -ne '[]'){throw 'Unexpected input discovery'}
     [IO.File]::WriteAllText("$friend\MG1417.zip",'wrong file')
-    $found=@(& "$friend\scripts\Find-Inputs.ps1" -Directory $friend -Json|ConvertFrom-Json)
+    $found=@(& "$friend\scripts\Find-Inputs.ps1" -Directory @($friend,"$friend\.") -Json|ConvertFrom-Json)
     if($found.Count -ne 1 -or $found[0].state -ne 'mismatch' -or (Test-Path -LiteralPath "$friend\.local")){throw 'Input verification failed'}
-    "PASS: literal paths, damaged layout, read-only discovery, acquisition plan and pack selection"
+    [IO.File]::WriteAllText("$old\MG1417.zip",'another copy')
+    $found=@(& "$friend\scripts\Find-Inputs.ps1" -Directory @($friend,"$friend\.",$old))
+    if($found.Count -ne 2 -or $found[0].path -eq $found[1].path){throw 'Expected one result per distinct file path'}
+    "PASS: path and file diagnostics, deduplicated discovery, damaged layout, acquisition plan and pack selection"
 }finally{
     $resolved=(Resolve-Path -LiteralPath $fixture).Path
     if((Split-Path $resolved -Parent) -ne $base -or (Split-Path $resolved -Leaf) -ne "test-$id"){throw 'Unsafe fixture location'}
